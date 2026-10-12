@@ -172,31 +172,3 @@ entrada común para cliente y facilita reemplazar gradualmente rutas del
 monolito. La separación también introduce responsabilidades operativas nuevas:
 supervisión del servicio Flask, disponibilidad de la red entre contenedores,
 versionado del contrato y manejo explícito de fallos.
-
-Próximos pasos para completar una migración funcional de extremo a extremo:
-
-1. Acordar y versionar el contrato JSON de entrada y salida con consumidores.
-2. Llevar al servicio nuevo la generación de la propuesta que hoy realiza el
-   dominio existente, manteniendo sus validaciones.
-3. Definir propiedad y persistencia de los planes, así como la estrategia de
-   transición de datos.
-4. Añadir pruebas de contrato y de integración a través de Nginx.
-5. Medir errores, latencia y uso antes de desviar más tráfico; definir fallback
-   y plan de reversión.
-
-## Publicación como página nueva en GitHub Wiki
-
-La fuente versionada de esta página es
-`docs/IMPLEMENTACION_PATRON_ESTRANGULADOR.md`. Para publicarla sin mezclarla con
-la página de Entrega 1:
-
-1. Abre la pestaña **Wiki** del repositorio en GitHub.
-2. Selecciona **Create the first page** o **New page**.
-3. Usa el título **Implementacion Patron Estrangulador**.
-4. Copia el contenido de este archivo al editor de la Wiki y guarda la página.
-5. Revisa el diagrama Mermaid y las tablas en el renderizado de GitHub.
-
-La página Wiki es un repositorio separado de las ramas de código: subir este
-archivo a una rama no lo publica automáticamente en la Wiki. Si se quiere
-mantener sincronización automática, debe copiarse el contenido o configurarse
-un flujo aparte para publicar en el repositorio `.wiki`.
